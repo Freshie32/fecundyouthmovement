@@ -1,0 +1,73 @@
+/* Styles for Fecund Youth Movement */
+:root{
+  --accent:#2b8a78;
+  --muted:#6b7280;
+  --bg:#f7fafc;
+  --card:#ffffff;
+  --maxw:1100px;
+}
+body{
+  margin: 20px;
+  padding: 20px;
+}
+.cheetham{
+  height: 50px;
+  width: 50px;
+  border-radius: 30px;
+}
+*{box-sizing:border-box}
+body{font-family: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, Arial; margin:0; background:var(--bg); color:#111; -webkit-font-smoothing:antialiased; -moz-osx-font-smoothing:grayscale}
+header{background:linear-gradient(90deg, rgba(43,138,120,0.03), rgba(43,138,120,0.01)); padding:18px 0; border-bottom:1px solid rgba(0,0,0,0.04)}
+.container{max-width:var(--maxw); margin:0 auto; padding:0 16px}
+.topbar{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.logo{font-family:'EB Garamond', serif; font-size:18px; font-weight:700; color:var(--accent)}
+nav a{color:var(--muted); text-decoration:none;padding:8px 10px;border-radius:8px}
+nav a:hover{background:rgba(11,83,68,0.06); color:var(--accent)}
+
+/* Hero */
+.hero{display:flex;align-items:center;justify-content:space-between;gap:20px; padding:36px 0}
+.brand h1{margin:0;font-size:42px;letter-spacing:1px;font-weight:800;font-family:'EB Garamond', serif;color:var(--accent);text-transform:uppercase}
+.brand .small{font-size:16px;margin-left:6px;font-weight:600;color:#0f1724}
+.motto{margin-top:8px;color:var(--muted);font-weight:600}
+
+/* Slider */
+.slider{flex:0 0 380px; max-width:5000px; background:var(--card); border-radius:12px; box-shadow:0 6px 20px rgba(15,23,42,0.06); overflow:hidden}
+.slides{position:relative;height:230px}
+.slide{position:absolute;top:0;left:0;width:100%;height:100%;display:flex;align-items:center;justify-content:center;transition:opacity 0.6s ease;opacity:0}
+.slide.active{opacity:1}
+.slide img{width:100%;height:100%;object-fit:cover;display:block}
+.slider-controls{display:flex;justify-content:center;padding:10px;background:linear-gradient(180deg, rgba(255,255,255,0.8), rgba(245,246,247,0.9));gap:8px}
+.dot{width:12px;height:12px;border-radius:50%;background:#d1d5db;cursor:pointer;border:none}
+.dot.active{background:var(--accent)}
+
+/* Content cards */
+.card{background:var(--card); padding:18px;border-radius:12px; box-shadow:0 6px 18px rgba(15,23,42,0.04); margin-bottom:18px}
+.two-up{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.vision, .mission{padding:12px}
+.core-values ul{margin:8px 0;padding-left:20px}
+
+/* Programs */
+.programs h3{text-decoration:underline;margin-bottom:8px}
+
+/* Leaders */
+.leaders-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:16px;margin-top:12px}
+.leader{text-align:center}
+.leader img{width:110px;height:110px;border-radius:50%;object-fit:cover;display:block;margin:0 auto 8px;border:4px solid rgba(255,255,255,0.6);box-shadow:0 6px 18px rgba(11,83,68,0.06)}
+.leader p{margin:0;font-weight:600;color:#0f1724}
+
+/* Contact & form */
+.center{text-align:center}
+form.form{display:grid;gap:12px;max-width:720px;margin:12px auto}
+input[type=text], input[type=email], textarea{padding:12px;border-radius:8px;border:1px solid #e6e9ee;font-size:15px;width:100%}
+textarea{min-height:120px;resize:vertical}
+.form-actions{display:flex;gap:12px;justify-content:flex-end}
+button.btn{background:var(--accent);color:white;padding:12px 16px;border:none;border-radius:10px;font-weight:700;cursor:pointer}
+footer{padding:20px 0;color:var(--muted);font-size:14px;text-align:center}
+
+/* Responsive */
+@media (max-width:900px){
+  .hero{flex-direction:column;align-items:flex-start}
+  .slider{width:100%;max-width:100%}
+  .two-up{grid-template-columns:1fr}
+  .brand h1{font-size:32px}
+}
